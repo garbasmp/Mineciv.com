@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Minecraft Côte d’Ivoire</title>
+<meta name="claude:search" content="Site d’accueil pour la communauté Minecraft de Côte d’Ivoire. On y découvre les activités proposées, les règles et un générateur de message de présentation à copier. Style blocs pixel aux couleurs orange, blanc et vert.">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f8f4;--card:#fff;--ink:#14261b;--o:#f77f00;--g:#007a45;--dirt:#7a5235}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1b14;--card:#192a20;--ink:#eaf5ed}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1b14;--card:#192a20;--ink:#eaf5ed}
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,sans-serif}
+h1,h2,h3{font-family:'Pixelify Sans',monospace;line-height:1.15;margin:0 0 12px}
+h1{font-size:clamp(2.4rem,11vw,4.6rem)}
+.w{max-width:760px;margin:auto;padding:36px 20px}
+.flag{display:grid;grid-template-columns:repeat(3,1fr);height:96px}
+.flag i:nth-child(1){background:var(--o)}.flag i:nth-child(2){background:#fff}.flag i:nth-child(3){background:#009e60}
+.flag i{box-shadow:inset -8px -8px 0 #0002,inset 8px 8px 0 #fff4}
+.ground{height:22px;background:var(--dirt);border-top:8px solid var(--g)}
+.btn{display:inline-block;font:700 1.1rem 'Pixelify Sans',monospace;background:var(--g);color:#fff;border:0;border-bottom:6px solid #004c2b;padding:12px 20px;text-decoration:none;cursor:pointer}
+.btn:active{border-bottom-width:2px;transform:translateY(4px)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.b{background:var(--card);padding:18px;border-top:8px solid var(--o)}
+.b:nth-child(2){border-color:#9aa8a0}.b:nth-child(3){border-color:#009e60}
+label{display:block;font-weight:700;margin-bottom:12px}
+input,select,textarea{display:block;width:100%;font:inherit;padding:10px;background:var(--card);color:var(--ink);border:3px solid var(--g)}
+header.w{max-width:none;background-color:#f77f00;background-image:conic-gradient(#ffffff1f 25%,#0000 0 50%,#0000000f 0 75%,#0000 0);background-size:48px 48px;color:#1d1206;text-align:center}
+header p{max-width:34em;margin:0 auto 20px}
+.ground{height:44px;border-top:18px solid #3fa535;background:var(--dirt) conic-gradient(#0000002e 25%,#0000 0 50%,#ffffff1a 0 75%,#0000 0) 0 0/16px 16px}
+h2{border-left:18px solid #f77f00;border-right:0;padding-left:12px}
+.team{max-width:none;background:#006b3c;color:#fff}
+.team>*{max-width:720px;margin-left:auto;margin-right:auto}
+.team .b{color:var(--ink);text-align:center;overflow-wrap:anywhere}
+.head{width:64px;height:64px;margin:0 auto 12px;background:#f77f00;box-shadow:inset -8px -8px 0 #0003,inset 8px 8px 0 #fff4}
+.b:nth-child(2) .head{background:#fff;border:2px solid #9aa8a0}.b:nth-child(3) .head{background:#009e60}
+fieldset{border:3px solid var(--g);margin:0 0 12px;padding:8px 12px}
+legend{font-weight:700}
+fieldset label{margin:0;padding:6px 0}
+fieldset input{display:inline;width:20px;height:20px;margin-right:8px;vertical-align:middle;accent-color:var(--g)}
+</style>
+</head>
+<body>
+<div class="flag" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="ground"></div>
+<header class="w">
+<h1>Minecraft Côte d’Ivoire</h1>
+<p>Le SMP des joueurs Minecraft Java et Bedrock ivoiriens.</p>
+<a class="btn" href="#discord">Rejoindre le Discord</a>
+</header>
+<div class="ground"></div>
+<main>
+<section class="w team">
+<h2>Les 3 fondateurs</h2>
+<div class="grid">
+<div class="b"><div class="head" aria-hidden="true"></div><h3>Inophanciv</h3>Pseudo : Inophanciv</div>
+<div class="b"><div class="head" aria-hidden="true"></div><h3>Mell0 Carl</h3>Pseudo : Mell0_Carl</div>
+<div class="b"><div class="head" aria-hidden="true"></div><h3>NissiFC03</h3>Pseudo : 4MyBear</div>
+</div>
+</section>
+<section class="w" id="discord">
+<h2>Notre Discord</h2>
+<p>Viens discuter et jouer avec la communauté.</p>
+<a class="btn" href="https://discord.gg/qmTGQCAdq" target="_blank" rel="noopener">Ouvrir Discord</a>
+</section>
+<section class="w">
+<h2>🇨🇮 Esprit de la communauté</h2>
+<p>Nous sommes une communauté de joueurs ivoiriens et passionnés de Minecraft.</p>
+<p>Que tu sois débutant, crack ou premium, Java ou Bedrock, tu es le bienvenu !</p>
+<p>Ici, chacun a sa place. On partage la même passion, on apprend les uns des autres et on fait grandir ensemble la communauté Minecraft ivoirienne, dans la bonne humeur.</p>
+<p><strong>Respect – Entraide – Fair-play – Unité</strong></p>
+</section>
+<section class="w">
+<h2>Règles à respecter</h2>
+<p><strong>Bienvenue dans la communauté Minecraft Côte d'Ivoire !</strong></p>
+<p>Notre objectif est de rassembler les joueurs Minecraft ivoiriens dans une ambiance conviviale, respectueuse et amusante. Pour garantir une bonne expérience à tous, chaque membre doit respecter les règles suivantes.</p>
+<h3>📌 1. RESPECT ET COMPORTEMENT</h3>
+<ul><li>Le respect entre membres est obligatoire.</li><li>Les insultes, provocations, harcèlements et discriminations sont interdits.</li><li>Évitez les disputes et les conflits inutiles.</li><li>Respectez les décisions du staff.</li></ul>
+<h3>💬 2. UTILISATION DES SALONS</h3>
+<ul><li>Utilisez chaque salon selon son thème.</li><li>Évitez le spam et les messages répétitifs.</li><li>Ne faites pas de publicité sans autorisation.</li><li>Évitez les mentions abusives (@everyone, @here).</li></ul>
+<h3>⛏️ 3. COMMUNAUTÉ MINECRAFT</h3>
+<ul><li>Le partage de serveurs, skins, maps et ressources Minecraft est autorisé dans les salons appropriés.</li><li>Les arnaques, vols de comptes et tentatives de piratage sont strictement interdits.</li><li>Respectez les autres joueurs en jeu.</li><li>Toute tricherie ou utilisation de logiciels interdits sur les serveurs de la communauté peut être sanctionnée.</li></ul>
+<h3>🎙️ 4. SALONS VOCAUX</h3>
+<ul><li>Ne criez pas et ne perturbez pas les discussions.</li><li>Évitez les bruits gênants et les soundboards abusifs.</li><li>Respectez les personnes qui prennent la parole.</li><li>Les enregistrements sans consentement sont interdits.</li></ul>
+<h3>🚫 5. CONTENUS INTERDITS</h3>
+<ul><li>Contenus pornographiques ou choquants.</li><li>Liens malveillants et fichiers suspects.</li><li>Arnaques et fausses informations destinées à tromper les membres.</li><li>Publicités abusives et invitations Discord non autorisées.</li></ul>
+<h3>🛡️ 6. RÈGLES DU STAFF</h3>
+<ul><li>Le staff est chargé de maintenir l'ordre sur le serveur.</li><li>Toute contestation doit se faire calmement en privé ou dans le salon prévu.</li><li>L'usurpation du rôle d'un membre du staff est interdite.</li></ul>
+<h3>⚖️ 7. SANCTIONS</h3>
+<p>Tout non-respect du règlement peut entraîner :</p>
+<ul><li>Avertissement.</li><li>Mute temporaire.</li><li>Expulsion du serveur.</li><li>Bannissement temporaire ou définitif selon la gravité.</li></ul>
+<p>Les sanctions sont adaptées à la gravité et à la répétition des infractions.</p>
+<p>En restant sur ce serveur, tu acceptes de respecter ce règlement.</p>
+<p><strong>Bienvenue dans Minecraft Côte d'Ivoire ! 🇨🇮⛏️</strong></p>
+</section>
+<section class="w" id="rejoindre">
+<h2>Présente-toi</h2>
+<p>Remplis, copie, puis colle ton message sur notre Discord dans #présentation</p>
+<label>Pseudo Minecraft<input id="p" maxlength="16"></label>
+<label>Version<select id="v"><option>Java</option><option>Bedrock</option></select></label>
+<label><span id="dl">Type de compte</span><select id="d"><option>compte premium</option><option>launcher crack</option></select></label>
+<fieldset id="a"><legend>Ce que tu aimes</legend>
+<label><input type="checkbox" value="la survie" checked> la survie</label>
+<label><input type="checkbox" value="la construction"> la construction</label>
+<label><input type="checkbox" value="le PvP"> le PvP</label>
+<label><input type="checkbox" value="la redstone"> la redstone</label>
+</fieldset>
+<label>Ton message<textarea id="m" rows="3" readonly></textarea></label>
+<button class="btn" id="c" type="button">Copier le message</button>
+<p id="s" role="status"></p>
+</section>
+</main>
+<div class="ground"></div>
+<footer class="w">Site fait par des fans, non affilié à Mojang ni à Microsoft.</footer>
+<script>
+const $=i=>document.getElementById(i);
+function maj(){$('m').value=`Salut ! Mon pseudo est ${$('p').value.trim()||'…'}, je joue sur ${$('v').value==='Java'?`Java (${$('d').value})`:$('d').value} et j’aime ${[...document.querySelectorAll('#a input:checked')].map(x=>x.value).join(', ')||'…'}. 🇨🇮`;$('s').textContent=''}
+$('v').addEventListener('input',()=>{const j=$('v').value==='Java';$('dl').textContent=j?'Type de compte':'Appareil';$('d').replaceChildren(...(j?['compte premium','launcher crack']:['Minecraft Bedrock PC','Minecraft Bedrock Pocket Edition']).map(t=>new Option(t)))});
+['p','v','d','a'].forEach(i=>$(i).addEventListener('input',maj));maj();
+$('c').onclick=async()=>{try{await navigator.clipboard.writeText($('m').value);$('s').textContent='Message copié.'}catch(e){$('m').select();$('s').textContent='Message sélectionné : copie-le à la main.'}};
+</script>
+</body>
+</html>
